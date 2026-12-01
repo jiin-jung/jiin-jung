@@ -107,17 +107,17 @@ AI의 도움도 적극적으로 받고 있습니다. 다만 AI가 만들어준 �
 
 > 사전 등록과 추천 시스템, 이벤트 당일 응모를 제공하는 이벤트 참여 서비스
 
-![Status](https://img.shields.io/badge/Status-In%20Progress-555555?style=flat-square)
+**실사용자 이벤트 운영:** 10분간 고유 참여자 48명, 피크 초당 25건 요청, 팀 대시보드 기준 5xx 0%
 
-* **1인 백엔드 개발**로 서비스 구조, 데이터 모델, 인증·인가, API 및 테스트 설계·구현
-* Google OIDC 기반 소셜 로그인과 Spring Security·CSRF를 적용한 사전 등록 기능 구현
+* **3인 팀 PM · 풀스택**으로 사전 등록 서비스 구조, 데이터 모델, 인증·인가, API·화면 및 테스트 설계·구현
+* 네이버 OAuth2 로그인과 Spring Security·CSRF를 적용한 사전 등록 기능 구현
 * 동일 계정·정규화 이메일 중복 등록, 자기추천, 추천 관계 변경을 제한하는 검증 로직 구현
 * 추천 인원과 최초 코드 사용 보너스를 기반으로 한 점수 및 공동 순위 로직 구현
 * `common`, `notification-service`, `event-entry-service` 기반 멀티모듈 구조 설계
 * Flyway 기반 DB 마이그레이션 및 H2 PostgreSQL 모드를 활용한 통합 테스트 구성
 * 사전 등록 유입 경로(`utm_source`) 저장 및 관리자 대시보드 집계 구현
 * 정상 등록, 중복 등록, 자기추천, 동시 추천, 관리자 권한, CSRF 등 주요 시나리오 검증
-* AWS SES·EventBridge Scheduler 기반 알림 및 이벤트 응모 기능 확장 예정
+* AWS SES 사전 등록 알림 메일: 발송 요청이 성공한 경우에만 기록해, 다시 실행해도 이미 받은 사람은 건너뜀
 
 **Tech**
 
